@@ -2,7 +2,7 @@ package RecursionCon;
 import java.util.Scanner;
 
 class Practice {
-    public int test(int num) {
+     public static int test(int num) {
         // Base condition
         if (num == 1 || num == 0) {
             return 1;
